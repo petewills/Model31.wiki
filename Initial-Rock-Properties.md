@@ -1,4 +1,4 @@
-**My Initial Rock Properties:**
+### **My Initial Rock Properties:**
 
 wilrich    = {'name': 'wil', 'vp': 3000.0, 'vs': 1800.0, 'rho': 2400.0, 'phi': 0.05, 'dz': 0.0}
 
@@ -12,7 +12,7 @@ GAS = {'name': 'GAS', 'vp': 490, 'rho': 18.5}      # http://www.peacesoftware.de
 
 BIT = {'name': 'BIT', 'vp': 1350.0, 'rho': 940.0}   # Mochinaga et al  at 100C
 
-**From Yang**
+### **From Yang**
 wilrich = {'name': 'wil', 'vp': 3000.0, 'vs': 1800.0, 'rho': 2400.0, 'phi': 0.05, 'dz': 0.0, 'color': 'm'}
 
 blueskyBIT = {'name': 'blBIT', 'vp': 2850.0, 'vs': 1700.0, 'rho': 2090.0, 'phi': 0.28,
